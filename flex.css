@@ -1,0 +1,73 @@
+.box{
+    display: flex;
+    background-color: pink;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.box div{
+    background-color: aquamarine;
+    margin: 5px;
+    padding: 10px;
+    font-size: 30px;
+}
+.box1{
+    display: flex;
+    background-color: red;
+    flex-wrap: wrap;
+    justify-content: start;
+}
+.box1 div{
+    background-color: lightsalmon;
+    margin: 5px;
+    padding: 10px;
+    font-size: 30px;
+}
+.box2{
+    display: flex;
+    background-color: yellow;
+    flex-wrap: wrap;
+    justify-content: end;
+}
+.box2 div{
+    background-color: violet;
+    margin: 5px;
+    padding: 10px;
+    font-size: 30px;
+}
+.box3{
+    display: flex;
+    background-color: yellow;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.box3 div{
+    background-color: lightgrey;
+    margin: 5px;
+    padding: 10px;
+    font-size: 30px;
+}
+.box4{
+    display: flex;
+    background-color: white;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.box4 div{
+    background-color: greenyellow;
+    margin: 5px;
+    padding: 10px;
+    font-size: 30px;
+}
+.box5{
+    display: flex;
+    background-color: yellow;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.box5 div{
+    background-color: violet;
+    margin: 5px;
+    padding: 10px;
+    font-size: 30px;
+}
+
